@@ -1,0 +1,12 @@
+services:
+  cli-proxy-api:
+    ports:
+      - "127.0.0.1:8317:8317"
+
+  debug:
+    image: alpine
+    profiles:
+      - debug
+    volumes:
+      - data:/proxy/data
+      - plugins:/proxy/plugins

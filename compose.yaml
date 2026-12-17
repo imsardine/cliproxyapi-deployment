@@ -1,0 +1,15 @@
+services:
+  cli-proxy-api:
+    build: .
+    restart: unless-stopped
+    expose:
+      - "8317"
+    environment:
+      MANAGEMENT_PASSWORD: ${MANAGEMENT_PASSWORD:?required}
+    volumes:
+      - data:/data
+      - plugins:/CLIProxyAPI/plugins
+
+volumes:
+  data:
+  plugins:

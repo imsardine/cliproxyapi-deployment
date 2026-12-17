@@ -1,0 +1,11 @@
+config-version: 8
+
+server:
+  host: ""
+  port: 8317
+
+management:
+  allow-remote: true
+  disable-control-panel: false
+
+auth-dir: "/data/auths"
